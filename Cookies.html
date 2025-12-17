@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bouton Fuyant</title>
+    <style>
+        #boutonFuyant {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+            background-color: red;
+            color: white;
+            border: none;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+    <button id="boutonFuyant">Accepter les cookies</button>
+
+    <script>
+        const bouton = document.getElementById('boutonFuyant');
+        
+        document.addEventListener('mousemove', (souris) => {
+            const rect = bouton.getBoundingClientRect();
+            const distance = Math.sqrt(
+                Math.pow(souris.clientX - (rect.left + rect.width / 2), 2) +
+                Math.pow(souris.clientY - (rect.top + rect.height / 2), 2)
+            );
+
+            if (distance < 100) {
+                const newTop = Math.random() * (window.innerHeight - rect.height);
+                const newLeft = Math.random() * (window.innerWidth - rect.width);
+
+                bouton.style.top = newTop + 'px';
+                bouton.style.left = newLeft + 'px';
+            }
+        });
+    </script>
+</body>
+</html>

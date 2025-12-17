@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+
+<html lang="fr">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Page de Connexion</title>
+
+    <style>
+
+        body {
+
+            font-family: Arial, sans-serif;
+
+            display: flex;
+
+            justify-content: center;
+
+            align-items: center;
+
+            height: 100vh;
+
+            margin: 0;
+
+            background-color: #f0f0f0;
+
+        }
+
+        .login-container {
+
+            background: white;
+
+            padding: 20px;
+
+            border-radius: 8px;
+
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+
+            text-align: center;
+
+        }
+
+        .login-container h1 {
+
+            margin-bottom: 20px;
+
+        }
+
+        .login-container input {
+
+            margin: 10px 0;
+
+            padding: 10px;
+
+            width: 100%;
+
+            box-sizing: border-box;
+
+        }
+
+        .login-container button {
+
+            background-color: #4CAF50;
+
+            color: white;
+
+            padding: 10px;
+
+            border: none;
+
+            width: 100%;
+
+            cursor: pointer;
+
+            border-radius: 5px;
+
+        }
+
+        .login-container button:hover {
+
+            background-color: #45a049;
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <div class="login-container">
+
+        <h1>Connexion</h1>
+
+        <form id="loginForm">
+
+            <input type="text" id="username" placeholder="Nom d'utilisateur" required>
+
+            <input type="password" id="password" placeholder="Mot de passe" required>
+
+            <button type="submit">Se connecter</button>
+
+        </form>
+
+        <p id="error" style="color: red; display: none;">Nom d'utilisateur ou mot de passe incorrect.</p>
+
+    </div>
+
+    <script>
+
+        const correctUsername = "snt";
+
+        const correctPassword = "lycee";
+
+        document.getElementById("loginForm").addEventListener("submit", function(event) {
+
+            event.preventDefault(); // Empêche le rechargement de la page
+
+           
+
+            const username = document.getElementById("username").value;
+
+            const password = document.getElementById("password").value;
+
+            if (username === correctUsername && password === correctPassword) {
+
+                window.location.href = "page d'acceuil site.html"; // Redirige vers une autre page
+
+            } else {
+
+                document.getElementById("error").style.display = "block"; // Affiche un message d'erreur
+
+            }
+
+        });
+
+    </script>
+
+</body>
+
+</html>

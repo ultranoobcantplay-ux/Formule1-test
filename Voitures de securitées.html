@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+
+<html lang="fr">
+<head>
+    <link href="Mise_en_page.css" rel="stylesheet" />
+	<meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Barre Cookies</title>
+    <style>
+        #cookieBar {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background-color: #f4f4f4;
+            color: #333;
+            text-align: center;
+            padding: 15px;
+            box-shadow: 0 -2px 5px rgba(0, 0, 0, 0.2);
+            font-family: Arial, sans-serif;
+        }
+
+        #cookieBar button {
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+    <div id="cookieBar">
+        Cliquez sur accepter pour accepter les cookies
+        <button id="acceptCookies">Accepter</button>
+    </div>
+
+    <script>
+        document.getElementById('acceptCookies').addEventListener('click', () => {
+            document.getElementById('cookieBar').style.display = 'none';
+        });
+    </script>
+</body>
+<h1>Les voitures de sécurité<h1/>
+
+<img src="M243595-scaled.jpg"/>
+<br/>
+<br/>
+<h2>Aussi appelée « pace car » aux États-Unis, son objectif est de ralentir le leader de la course afin que les commissaires de course interviennent en toute sécurité pour nettoyer la piste, évacuer une voiture accidentée ou laisser les médecins porter secours à un pilote blessé.
+<br/>
+<h1>Les voitures de course<h1/>
+</html>
